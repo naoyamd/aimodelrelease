@@ -16507,5 +16507,45 @@
     "aliases": [
       "mistral-small-4-119b-2603-eagle"
     ]
+  },
+  {
+    "id": "others-command-a-translate-08-2025",
+    "orgId": "others",
+    "creator": "Cohere",
+    "name": "command-a-translate-08-2025",
+    "releaseDate": "2025-08-27",
+    "releaseMonth": "2025-08",
+    "tier": "flagship",
+    "categories": [
+      "flagship",
+      "open-weights"
+    ],
+    "openWeights": true,
+    "contextWindow": null,
+    "summary": {
+      "ja": "Cohereが公開したcommand-a-translate-08-2025（フラッグシップ世代モデル・オープンウェイト公開）。",
+      "zh": "Cohere发布的 command-a-translate-08-2025，新一代旗舰模型、开放权重开源。",
+      "en": "command-a-translate-08-2025 by Cohere: transformers safetensors cohere2 text-generation conversational en fr de es it pt ja ko zh ar el fa pl id cs he hi nl ro ru tr uk vi base_model:Coher…"
+    },
+    "highlights": {
+      "ja": [
+        "2025-08-27 公開（自動クロール検知: Hugging Face (CohereLabs)）",
+        "フラッグシップ世代モデル / オープンウェイト公開"
+      ],
+      "zh": [
+        "发布于 2025-08-27（每日自动抓取收录）",
+        "新一代旗舰模型 / 开放权重开源"
+      ],
+      "en": [
+        "Released 2025-08-27 (auto-tracked via Hugging Face (CohereLabs))",
+        "Flagship release · open-weights"
+      ]
+    },
+    "officialUrl": "https://huggingface.co/CohereLabs/command-a-translate-08-2025",
+    "source": "crawled",
+    "discoveredFrom": "Hugging Face (CohereLabs)",
+    "aliases": [
+      "command-a-translate-08-2025"
+    ]
   }
 ]
