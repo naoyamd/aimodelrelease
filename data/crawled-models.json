@@ -16547,5 +16547,203 @@
     "aliases": [
       "command-a-translate-08-2025"
     ]
+  },
+  {
+    "id": "glm-z-ai-glm-5-4",
+    "orgId": "glm",
+    "name": "Z.ai: GLM 5.4",
+    "releaseDate": "2026-12-02",
+    "releaseMonth": "2026-12",
+    "tier": "flagship",
+    "categories": [
+      "flagship",
+      "reasoning",
+      "open-weights",
+      "multimodal"
+    ],
+    "openWeights": true,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "Z.ai (GLM)が公開したZ.ai: GLM 5.4（フラッグシップ世代モデル・オープンウェイト公開・高度推論対応）。",
+      "zh": "智谱 Z.ai (GLM)发布的 Z.ai: GLM 5.4，新一代旗舰模型、开放权重开源、支持深度推理。",
+      "en": "Z.ai: GLM 5.4 by Z.ai (GLM): GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning…"
+    },
+    "highlights": {
+      "ja": [
+        "2026-12-02 公開（自動クロール検知: OpenRouter API）",
+        "フラッグシップ世代モデル / オープンウェイト公開 / 高度推論対応 / マルチモーダル対応 / 最大1Mコンテキスト"
+      ],
+      "zh": [
+        "发布于 2026-12-02（每日自动抓取收录）",
+        "新一代旗舰模型 / 开放权重开源 / 支持深度推理 / 多模态理解 / 支持 1M 上下文"
+      ],
+      "en": [
+        "Released 2026-12-02 (auto-tracked via OpenRouter API)",
+        "Flagship release · open-weights · advanced reasoning · multimodal · 1M context window"
+      ]
+    },
+    "officialUrl": "https://openrouter.ai/models/z-ai/glm-5.4",
+    "source": "crawled",
+    "discoveredFrom": "OpenRouter API",
+    "aliases": [
+      "z.ai: glm 5.4"
+    ]
+  },
+  {
+    "id": "deepseek-deepseek-v4-1-flash-1017-tee",
+    "orgId": "deepseek",
+    "name": "DeepSeek V4.1 Flash 1017 (TEE)",
+    "releaseDate": "2026-10-17",
+    "releaseMonth": "2026-10",
+    "tier": "notable",
+    "categories": [
+      "open-weights",
+      "multimodal",
+      "compact"
+    ],
+    "openWeights": true,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "DeepSeekが公開したDeepSeek V4.1 Flash 1017 (TEE)（主要アップデートモデル・オープンウェイト公開・マルチモーダル対応）。",
+      "zh": "DeepSeek发布的 DeepSeek V4.1 Flash 1017 (TEE)，重要版本更新、开放权重开源、多模态理解。",
+      "en": "DeepSeek V4.1 Flash 1017 (TEE) by DeepSeek: DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1…"
+    },
+    "highlights": {
+      "ja": [
+        "2026-10-17 公開（自動クロール検知: OpenRouter API）",
+        "主要アップデートモデル / オープンウェイト公開 / マルチモーダル対応 / 最大1Mコンテキスト"
+      ],
+      "zh": [
+        "发布于 2026-10-17（每日自动抓取收录）",
+        "重要版本更新 / 开放权重开源 / 多模态理解 / 支持 1M 上下文"
+      ],
+      "en": [
+        "Released 2026-10-17 (auto-tracked via OpenRouter API)",
+        "Notable release · open-weights · multimodal · 1M context window"
+      ]
+    },
+    "officialUrl": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1017:tee",
+    "source": "crawled",
+    "discoveredFrom": "OpenRouter API",
+    "aliases": [
+      "deepseek v4.1 flash 1017 (tee)"
+    ]
+  },
+  {
+    "id": "glm-z-ai-glm-5-3-flash-tee",
+    "orgId": "glm",
+    "name": "Z.ai: GLM 5.3 Flash (TEE)",
+    "releaseDate": "2026-08-26",
+    "releaseMonth": "2026-08",
+    "tier": "notable",
+    "categories": [
+      "open-weights",
+      "multimodal",
+      "compact"
+    ],
+    "openWeights": true,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "Z.ai (GLM)が公開したZ.ai: GLM 5.3 Flash (TEE)（主要アップデートモデル・オープンウェイト公開・マルチモーダル対応）。",
+      "zh": "智谱 Z.ai (GLM)发布的 Z.ai: GLM 5.3 Flash (TEE)，重要版本更新、开放权重开源、多模态理解。",
+      "en": "Z.ai: GLM 5.3 Flash (TEE) by Z.ai (GLM): GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear at…"
+    },
+    "highlights": {
+      "ja": [
+        "2026-08-26 公開（自動クロール検知: OpenRouter API）",
+        "主要アップデートモデル / オープンウェイト公開 / マルチモーダル対応 / 最大1Mコンテキスト"
+      ],
+      "zh": [
+        "发布于 2026-08-26（每日自动抓取收录）",
+        "重要版本更新 / 开放权重开源 / 多模态理解 / 支持 1M 上下文"
+      ],
+      "en": [
+        "Released 2026-08-26 (auto-tracked via OpenRouter API)",
+        "Notable release · open-weights · multimodal · 1M context window"
+      ]
+    },
+    "officialUrl": "https://openrouter.ai/models/z-ai/glm-5.3-flash:tee",
+    "source": "crawled",
+    "discoveredFrom": "OpenRouter API",
+    "aliases": [
+      "z.ai: glm 5.3 flash (tee)"
+    ]
+  },
+  {
+    "id": "google-gemini-4-live-gemini-4-live-translate",
+    "orgId": "google",
+    "name": "Gemini 4 Live & Gemini 4 Live Translate",
+    "releaseDate": "2026-11-18",
+    "releaseMonth": "2026-11",
+    "tier": "flagship",
+    "categories": [
+      "flagship",
+      "multimodal"
+    ],
+    "openWeights": false,
+    "contextWindow": null,
+    "summary": {
+      "ja": "Google DeepMindが公開したGemini 4 Live & Gemini 4 Live Translate（フラッグシップ世代モデル・クラウド/API展開・マルチモーダル対応）。",
+      "zh": "Google DeepMind发布的 Gemini 4 Live & Gemini 4 Live Translate，新一代旗舰模型、云端 API 服务、多模态理解。",
+      "en": "Google DeepMind released Gemini 4 Live & Gemini 4 Live Translate (Flagship release, API / cloud release, multimodal)."
+    },
+    "highlights": {
+      "ja": [
+        "2026-11-18 公開（自動クロール検知: Google DeepMind Blog RSS）",
+        "フラッグシップ世代モデル / クラウド/API展開 / マルチモーダル対応"
+      ],
+      "zh": [
+        "发布于 2026-11-18（每日自动抓取收录）",
+        "新一代旗舰模型 / 云端 API 服务 / 多模态理解"
+      ],
+      "en": [
+        "Released 2026-11-18 (auto-tracked via Google DeepMind Blog RSS)",
+        "Flagship release · API / cloud release · multimodal"
+      ]
+    },
+    "officialUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+    "source": "crawled",
+    "discoveredFrom": "Google DeepMind Blog RSS",
+    "aliases": [
+      "gemini 4 live & gemini 4 live translate"
+    ]
+  },
+  {
+    "id": "google-cellgemma-e4b",
+    "orgId": "google",
+    "name": "cellgemma-e4b",
+    "releaseDate": "2026-09-27",
+    "releaseMonth": "2026-09",
+    "tier": "notable",
+    "categories": [
+      "open-weights"
+    ],
+    "openWeights": true,
+    "contextWindow": null,
+    "summary": {
+      "ja": "Google DeepMindが公開したcellgemma-e4b（主要アップデートモデル・オープンウェイト公開）。",
+      "zh": "Google DeepMind发布的 cellgemma-e4b，重要版本更新、开放权重开源。",
+      "en": "cellgemma-e4b by Google DeepMind: transformers safetensors gemma4_text text-generation biology single-cell transcriptomics perturbation-prediction gene-expression gemma4 base_model:go…"
+    },
+    "highlights": {
+      "ja": [
+        "2026-09-27 公開（自動クロール検知: Hugging Face (google)）",
+        "主要アップデートモデル / オープンウェイト公開"
+      ],
+      "zh": [
+        "发布于 2026-09-27（每日自动抓取收录）",
+        "重要版本更新 / 开放权重开源"
+      ],
+      "en": [
+        "Released 2026-09-27 (auto-tracked via Hugging Face (google))",
+        "Notable release · open-weights"
+      ]
+    },
+    "officialUrl": "https://huggingface.co/google/cellgemma-e4b",
+    "source": "crawled",
+    "discoveredFrom": "Hugging Face (google)",
+    "aliases": [
+      "cellgemma-e4b"
+    ]
   }
 ]
