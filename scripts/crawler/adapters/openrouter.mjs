@@ -31,6 +31,9 @@ export async function crawlOpenRouter({ fetchFn = globalThis.fetch, url = OPENRO
       const slashIdx = id.indexOf("/");
       if (slashIdx <= 0) continue;
 
+      // Skip OpenRouter routing/billing variant entries (e.g. :batch, :free, :extended, :exacto, :nitro, :online)
+      if (/:[a-z0-9-]+$/i.test(id)) continue;
+
       const prefix = id.slice(0, slashIdx).toLowerCase();
       const orgId = OPENROUTER_ORG_MAP[prefix];
       if (!orgId) continue;

@@ -19,12 +19,12 @@ const execFileAsync = promisify(execFile);
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = resolve(__dirname, "..");
 
-test("curated dataset passes strict schema validation and spans 2022-11 to 2026-11 across all 12 orgs", async () => {
+test("curated dataset passes strict schema validation and spans 2022-11 to 2026-12 across all 13 orgs", async () => {
   const orgs = JSON.parse(await readFile(resolve(ROOT_DIR, "data/orgs.json"), "utf8"));
   const models = JSON.parse(await readFile(resolve(ROOT_DIR, "data/curated-models.json"), "utf8"));
 
-  assert.equal(orgs.length, 12);
-  assert.ok(models.length >= 165);
+  assert.equal(orgs.length, 13);
+  assert.ok(models.length >= 170);
   assert.equal(validateDataset({ orgs, models }), true);
 
   assert.deepEqual(
@@ -33,7 +33,7 @@ test("curated dataset passes strict schema validation and spans 2022-11 to 2026-
   );
   assert.deepEqual(
     orgs.filter((o) => o.group === "open").map((o) => o.id),
-    ["meta", "deepseek", "mistral", "qwen", "glm", "kimi"],
+    ["meta", "amazon", "deepseek", "mistral", "qwen", "glm", "kimi"],
   );
   assert.deepEqual(
     orgs.filter((o) => o.group === "japan").map((o) => o.id),
@@ -43,6 +43,10 @@ test("curated dataset passes strict schema validation and spans 2022-11 to 2026-
     orgs.filter((o) => o.group === "others").map((o) => o.id),
     ["others"],
   );
+
+  const amazonModels = models.filter((m) => m.orgId === "amazon");
+  assert.ok(amazonModels.length >= 5);
+  assert.ok(amazonModels.some((m) => m.id === "amazon-ergo" && m.openWeights === true));
 
   const japanModels = models.filter((m) => m.orgId === "japan");
   assert.ok(japanModels.length >= 18);
@@ -70,7 +74,7 @@ test("curated dataset passes strict schema validation and spans 2022-11 to 2026-
 
   const months = models.map((m) => m.releaseMonth).sort();
   assert.equal(months[0], "2022-11");
-  assert.equal(months[months.length - 1], "2026-11");
+  assert.equal(months[months.length - 1], "2026-12");
 });
 
 test("i18n dictionary has 100% key parity across JA, ZH, and EN and formats dates properly", () => {

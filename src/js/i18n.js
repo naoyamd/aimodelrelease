@@ -34,9 +34,9 @@ export const UI_TEXT = {
   ja: {
     pageTitle: "AI Model Release Radar — 主要AIモデルの月別リリース年表",
     pageDescription:
-      "OpenAI・Anthropic・Google・xAI（非公開寄り）と Meta・DeepSeek・Mistral・Qwen・GLM・Kimi（公開寄り）、さらに日本発 AI・Others まで計12列で一覧できる月次リリースマトリクス。",
+      "OpenAI・Anthropic・Google・xAI（非公開寄り）と Meta・Amazon・DeepSeek・Mistral・Qwen・GLM・Kimi（公開寄り）、さらに日本発 AI・Others まで計13列で一覧できる月次リリースマトリクス。",
     brandTitle: "AI MODEL RELEASE RADAR",
-    brandSubtitle: "非公開寄り4社｜公開寄り6社｜日本発｜Others · 月次リリース時刻表（毎日自動更新）",
+    brandSubtitle: "非公開寄り4社｜公開寄り7社｜日本発｜Others · 月次リリース時刻表（毎日自動更新）",
     liveBadge: "毎日自動更新",
     lastUpdated: "最終確認: {date}",
     kpiModels: "掲載モデル",
@@ -100,9 +100,9 @@ export const UI_TEXT = {
   zh: {
     pageTitle: "AI Model Release Radar — 全球著名 AI 模型月度发布矩阵",
     pageDescription:
-      "按闭源主力（OpenAI/Anthropic/Google/xAI）、开源主力（Meta/DeepSeek/Mistral/Qwen/GLM/Kimi）、日本自研 AI 与 Others 共 12 列横向对比大模型月度发布动态。",
+      "按闭源主力（OpenAI/Anthropic/Google/xAI）、开源主力（Meta/Amazon/DeepSeek/Mistral/Qwen/GLM/Kimi）、日本自研 AI 与 Others 共 13 列横向对比大模型月度发布动态。",
     brandTitle: "AI MODEL RELEASE RADAR",
-    brandSubtitle: "闭源主力4家｜开源主力6家｜日本自研｜Others · 月度发布时刻表（每日自动更新）",
+    brandSubtitle: "闭源主力4家｜开源主力7家｜日本自研｜Others · 月度发布时刻表（每日自动更新）",
     liveBadge: "每日自动更新",
     lastUpdated: "上次检查: {date}",
     kpiModels: "收录模型",
@@ -166,9 +166,9 @@ export const UI_TEXT = {
   en: {
     pageTitle: "AI Model Release Radar — Notable AI Models by Org & Month",
     pageDescription:
-      "A 12-column monthly AI model release timetable grouped by Closed-leaning vs Open-leaning labs, dedicated Japan labs, and global Others.",
+      "A 13-column monthly AI model release timetable grouped by Closed-leaning vs Open-leaning labs (including Amazon), dedicated Japan labs, and global Others.",
     brandTitle: "AI MODEL RELEASE RADAR",
-    brandSubtitle: "4 CLOSED | 6 OPEN | JAPAN | OTHERS · DAILY RELEASE TIMETABLE",
+    brandSubtitle: "4 CLOSED | 7 OPEN | JAPAN | OTHERS · DAILY RELEASE TIMETABLE",
     liveBadge: "Daily Auto-Updated",
     lastUpdated: "Checked {date}",
     kpiModels: "Models",

@@ -353,7 +353,7 @@ function buildOgpHtml({ orgs, models }) {
   }
   .g-row, .o-row, .m-row {
     display: grid;
-    grid-template-columns: 60px repeat(12, minmax(0, 1fr));
+    grid-template-columns: 56px repeat(${orgs.length}, minmax(0, 1fr));
   }
   .g-row {
     border-bottom: 1.5px solid #0a0a0a;
@@ -408,24 +408,24 @@ function buildOgpHtml({ orgs, models }) {
   .o-head {
     border-top: 5px solid #0a0a0a;
     border-right: 1px solid #d4d4d4;
-    padding: 5px 5px;
+    padding: 5px 3.5px;
     display: flex;
     align-items: center;
-    gap: 4px;
+    gap: 3px;
     min-width: 0;
   }
   .o-head:last-child { border-right: 0; }
   .o-code {
-    padding: 1px 3px;
+    padding: 1px 2.5px;
     color: #ffffff;
     font-family: "Cascadia Mono", Consolas, monospace;
-    font-size: 8.5px;
+    font-size: 8px;
     font-weight: 700;
     flex-shrink: 0;
   }
   .o-name {
     font-family: "Cascadia Mono", Consolas, monospace;
-    font-size: 10.5px;
+    font-size: 9.5px;
     font-weight: 700;
     text-transform: uppercase;
     white-space: nowrap;

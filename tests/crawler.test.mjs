@@ -6,7 +6,12 @@ import { crawlOpenRouter } from "../scripts/crawler/adapters/openrouter.mjs";
 import { crawlRssFeeds } from "../scripts/crawler/adapters/rss.mjs";
 import { localizeCandidate } from "../scripts/crawler/lib/localizer.mjs";
 import { mergeModels } from "../scripts/crawler/lib/merger.mjs";
-import { formatContextWindow, toCanonicalKey, toIsoDate } from "../scripts/crawler/lib/normalizer.mjs";
+import {
+  formatContextWindow,
+  toCanonicalKey,
+  toIsoDate,
+  toLooseModelKey,
+} from "../scripts/crawler/lib/normalizer.mjs";
 import { evaluateNotability } from "../scripts/crawler/lib/notability-filter.mjs";
 import { validateDataset } from "../scripts/crawler/lib/validator.mjs";
 import { parseFeedXml } from "../scripts/crawler/lib/xml-parser.mjs";
@@ -73,6 +78,14 @@ test("parseFeedXml parses RSS 2.0 CDATA/entities and Atom entries", () => {
 test("normalizer strips prefixes/dates and formats context windows", () => {
   assert.equal(toCanonicalKey("openai", "openai/gpt-5.4-2026-03-05"), "openai:gpt-5-4");
   assert.equal(toCanonicalKey("anthropic", "Anthropic: Claude 3.7 Sonnet:beta"), "anthropic:claude-3-7-sonnet");
+  assert.equal(toCanonicalKey("glm", "Z.ai: GLM 5.2 (batch)"), "glm:glm-5-2");
+  assert.equal(toCanonicalKey("xai", "SpaceXSI: Grok 4.7"), "xai:grok-4-7");
+  assert.equal(toCanonicalKey("others", "ByteDance Seed: Seed 2.1 Turbo"), "others:seed-2-1-turbo");
+  assert.equal(toCanonicalKey("amazon", "Amazon Ergo"), "amazon:ergo");
+  assert.equal(toLooseModelKey("openai", "GPT-6.2 Astra Pro"), "openai:gpt-6-2-astra");
+  assert.equal(toLooseModelKey("deepseek", "DeepSeek V4 Pro 0813"), "deepseek:deepseek-v4-pro");
+  assert.equal(toLooseModelKey("mistral", "Mistral-Large-4-1T-A52B"), "mistral:mistral-large-4");
+  assert.equal(toLooseModelKey("amazon", "Nova Premier 1.0"), "amazon:nova-premier");
   assert.equal(formatContextWindow(1048576), "1M");
   assert.equal(formatContextWindow(128000), "128K");
   assert.equal(formatContextWindow(200000), "200K");
@@ -98,10 +111,13 @@ test("notability filter accepts landmark models and rejects noise/quantizations"
 
   for (const notable of [
     { orgId: "openai", name: "gpt-oss-120b", releaseDate: "2026-11-20", sourceType: "openrouter" },
+    { orgId: "amazon", name: "Amazon Ergo", releaseDate: "2026-11-20", sourceType: "openrouter" },
     { orgId: "mistral", name: "Pixtral Large", releaseDate: "2026-11-20", sourceType: "openrouter" },
     { orgId: "kimi", name: "Kimi K4", releaseDate: "2026-11-20", sourceType: "openrouter" },
     { orgId: "glm", name: "GLM-5.4", releaseDate: "2026-11-20", sourceType: "openrouter" },
     { orgId: "japan", creator: "PFN", name: "PLaMo 3.0 Prime", releaseDate: "2026-11-20", sourceType: "rss" },
+    { orgId: "japan", creator: "Sakana AI", name: "Sakana Namazu Small", releaseDate: "2026-11-20", sourceType: "rss" },
+    { orgId: "japan", creator: "Sakana AI", name: "Fugu Ultra v2", releaseDate: "2026-11-20", sourceType: "openrouter" },
     { orgId: "japan", creator: "LLM-jp", name: "LLM-jp-4.1", releaseDate: "2026-11-20", sourceType: "huggingface", likes: 300 },
     { orgId: "others", creator: "Cohere", name: "Command A+", releaseDate: "2026-11-20", sourceType: "openrouter" },
     { orgId: "others", creator: "MiniMax", name: "MiniMax M4", releaseDate: "2026-11-20", sourceType: "openrouter" },
@@ -112,7 +128,15 @@ test("notability filter accepts landmark models and rejects noise/quantizations"
 
   const noiseCases = [
     { orgId: "meta", name: "Llama-4-Scout-GGUF", releaseDate: "2026-11-20", sourceType: "huggingface", likes: 500 },
+    { orgId: "meta", name: "v0.2.0", description: "Llama 4 release tag", releaseDate: "2026-11-20", sourceType: "github" },
+    { orgId: "amazon", name: "Ergo-mxfp8", releaseDate: "2026-11-20", sourceType: "huggingface", likes: 500 },
     { orgId: "openai", name: "gpt-4o:free", releaseDate: "2026-11-20", sourceType: "openrouter" },
+    { orgId: "openai", name: "GPT-6.2 Astra (batch)", releaseDate: "2026-11-20", sourceType: "openrouter" },
+    { orgId: "openai", name: "GPT-5.5 System Card", releaseDate: "2026-11-20", sourceType: "rss" },
+    { orgId: "openai", name: "How Cursor uses GPT-5", releaseDate: "2026-11-20", sourceType: "rss" },
+    { orgId: "openai", name: "OpenAI Japan", description: "Bringing GPT-4o to Tokyo", releaseDate: "2026-11-20", sourceType: "rss" },
+    { orgId: "google", name: "gemma-4-12B-it-qat-w4a16-ct", releaseDate: "2026-11-20", sourceType: "huggingface", likes: 500 },
+    { orgId: "others", creator: "Cohere", name: "command-a-plus-05-2026-w4a4", releaseDate: "2026-11-20", sourceType: "huggingface", likes: 500 },
     { orgId: "openai", name: "text-embedding-3-large", releaseDate: "2026-11-20", sourceType: "openrouter" },
     {
       orgId: "openai",
@@ -154,6 +178,20 @@ test("all 4 crawler adapters handle mocked responses and tolerate partial errors
           architecture: { modality: "text+image->text" },
         },
         {
+          id: "openai/gpt-6.5:batch",
+          name: "OpenAI: GPT-6.5 (batch)",
+          created: 1795132800,
+          context_length: 1048576,
+        },
+        {
+          id: "amazon/ergo-1.0",
+          name: "Amazon Ergo",
+          created: 1795132800,
+          context_length: 1048576,
+          description: "Open-weights coding MoE model",
+          architecture: { modality: "text->text" },
+        },
+        {
           id: "moonshotai/kimi-k4",
           name: "Moonshot: Kimi K4",
           created: 1795132800,
@@ -179,16 +217,19 @@ test("all 4 crawler adapters handle mocked responses and tolerate partial errors
 
   const orRes = await crawlOpenRouter({ fetchFn: mockOpenRouter });
   assert.equal(orRes.ok, true);
-  assert.equal(orRes.candidates.length, 3);
+  assert.equal(orRes.candidates.length, 4);
   assert.equal(orRes.candidates[0].orgId, "openai");
   assert.equal(orRes.candidates[0].name, "GPT-6.5");
-  assert.equal(orRes.candidates[1].orgId, "kimi");
+  assert.equal(orRes.candidates[1].orgId, "amazon");
   assert.equal(orRes.candidates[1].creator, undefined);
-  assert.equal(orRes.candidates[1].openWeights, true);
-  assert.equal(orRes.candidates[1].name, "Kimi K4");
-  assert.equal(orRes.candidates[2].orgId, "others");
-  assert.equal(orRes.candidates[2].creator, "MiniMax");
-  assert.equal(orRes.candidates[2].name, "MiniMax M4");
+  assert.equal(orRes.candidates[1].name, "Amazon Ergo");
+  assert.equal(orRes.candidates[2].orgId, "kimi");
+  assert.equal(orRes.candidates[2].creator, undefined);
+  assert.equal(orRes.candidates[2].openWeights, true);
+  assert.equal(orRes.candidates[2].name, "Kimi K4");
+  assert.equal(orRes.candidates[3].orgId, "others");
+  assert.equal(orRes.candidates[3].creator, "MiniMax");
+  assert.equal(orRes.candidates[3].name, "MiniMax M4");
 
   const mockRss = async (url) => {
     if (url.includes("anthropic")) return textResponse("Server Error", 500);
@@ -364,6 +405,116 @@ test("localizer and merger deduplicate curated/aliases and append new notable di
   assert.equal(merged.mergedModels[0].contextWindow, "512K");
   assert.equal(merged.mergedModels[1].summary.ja, "curated ja");
 
+  assert.equal(validateDataset({ orgs, models: merged.mergedModels }), true);
+});
+
+test("merger deduplicates GPT Pro/batch/RSS variants, Z.ai/SpaceXSI prefixes, and sanitizes dirty existing crawled records", async () => {
+  const orgs = [
+    { id: "openai", order: 1, name: { ja: "OpenAI", zh: "OpenAI", en: "OpenAI" }, website: "https://openai.com/news/" },
+    { id: "glm", order: 2, name: { ja: "Z.ai (GLM)", zh: "智谱 Z.ai (GLM)", en: "Z.ai (GLM)" }, website: "https://z.ai/" },
+    { id: "xai", order: 3, name: { ja: "xAI", zh: "xAI", en: "xAI" }, website: "https://x.ai/news" },
+    { id: "amazon", order: 4, name: { ja: "Amazon (AWS)", zh: "Amazon (AWS)", en: "Amazon (AWS)" }, website: "https://aws.amazon.com/ai/" },
+    { id: "japan", order: 5, name: { ja: "日本発 AI (Japan)", zh: "日本自研 AI (Japan)", en: "Japan Labs" }, website: "https://llm-jp.nii.ac.jp/" },
+  ];
+
+  const curatedModels = [
+    {
+      id: "openai-gpt-6-2",
+      orgId: "openai",
+      name: "GPT-6.2 (Astra & Sol)",
+      releaseDate: "2026-11-17",
+      releaseMonth: "2026-11",
+      tier: "flagship",
+      categories: ["flagship", "reasoning"],
+      openWeights: false,
+      contextWindow: "1M",
+      summary: { ja: "ja", zh: "zh", en: "en" },
+      highlights: { ja: ["a"], zh: ["b"], en: ["c"] },
+      officialUrl: "https://openai.com/news/",
+      source: "curated",
+      aliases: ["gpt-6.2", "gpt-6.2-astra", "gpt-6.2-sol"],
+    },
+    {
+      id: "glm-5-2",
+      orgId: "glm",
+      name: "GLM-5.2",
+      releaseDate: "2026-06-16",
+      releaseMonth: "2026-06",
+      tier: "flagship",
+      categories: ["flagship", "open-weights"],
+      openWeights: true,
+      contextWindow: "200K",
+      summary: { ja: "ja", zh: "zh", en: "en" },
+      highlights: { ja: ["a"], zh: ["b"], en: ["c"] },
+      officialUrl: "https://z.ai/",
+      source: "curated",
+      aliases: ["glm-5.2"],
+    },
+  ];
+
+  const dirtyExisting = [
+    {
+      id: "openai-gpt-6-2-astra-batch",
+      orgId: "openai",
+      name: "GPT-6.2 Astra (batch)",
+      releaseDate: "2026-11-17",
+      releaseMonth: "2026-11",
+      tier: "flagship",
+      categories: ["flagship"],
+      openWeights: false,
+      contextWindow: "1M",
+      summary: { ja: "ja", zh: "zh", en: "en" },
+      highlights: { ja: ["a"], zh: ["b"], en: ["c"] },
+      officialUrl: "https://openrouter.ai/models/openai/gpt-6.2-astra:batch",
+      source: "crawled",
+      discoveredFrom: "OpenRouter API",
+    },
+    {
+      id: "glm-z-ai-glm-5-2",
+      orgId: "glm",
+      name: "Z.ai: GLM 5.2",
+      releaseDate: "2026-06-16",
+      releaseMonth: "2026-06",
+      tier: "flagship",
+      categories: ["flagship"],
+      openWeights: true,
+      contextWindow: "200K",
+      summary: { ja: "ja", zh: "zh", en: "en" },
+      highlights: { ja: ["a"], zh: ["b"], en: ["c"] },
+      officialUrl: "https://openrouter.ai/models/z-ai/glm-5.2",
+      source: "crawled",
+      discoveredFrom: "OpenRouter API",
+    },
+  ];
+
+  const merged = await mergeModels({
+    curatedModels,
+    existingCrawledModels: dirtyExisting,
+    orgs,
+    now: new Date("2026-12-03T12:00:00Z"),
+    incomingCandidates: [
+      // All of these MUST be deduplicated against curated GPT-6.2
+      { orgId: "openai", name: "GPT-6.2 Astra Pro", releaseDate: "2026-11-17", sourceType: "openrouter", officialUrl: "https://openrouter.ai/models/openai/gpt-6.2-astra-pro" },
+      { orgId: "openai", name: "GPT-6.2 Astra and Sol", releaseDate: "2026-11-17", sourceType: "rss", officialUrl: "https://openai.com/index/gpt-6-2" },
+      { orgId: "openai", name: "GPT-6.2 System Card", releaseDate: "2026-11-17", sourceType: "rss", officialUrl: "https://openai.com/index/gpt-6-2-card" },
+      // Simultaneous base + Pro for a NEW crawled model -> must collapse to single "GPT-6.1 Terra"
+      { orgId: "openai", name: "GPT-6.1 Terra Pro", releaseDate: "2026-10-26", sourceType: "openrouter", officialUrl: "https://openrouter.ai/models/openai/gpt-6.1-terra-pro", discoveredFrom: "OpenRouter API" },
+      { orgId: "openai", name: "GPT-6.1 Terra", releaseDate: "2026-10-26", sourceType: "openrouter", officialUrl: "https://openrouter.ai/models/openai/gpt-6.1-terra", discoveredFrom: "OpenRouter API" },
+      { orgId: "openai", name: "Introducing GPT-6.1 Terra", releaseDate: "2026-10-26", sourceType: "rss", officialUrl: "https://openai.com/index/gpt-6-1-terra", discoveredFrom: "OpenAI News RSS" },
+      // SpaceXSI prefix normalization
+      { orgId: "xai", name: "SpaceXSI: Grok 4.5", releaseDate: "2026-07-08", sourceType: "openrouter", officialUrl: "https://openrouter.ai/models/x-ai/grok-4.5" },
+      // Sakana AI Japan tracking
+      { orgId: "japan", creator: "Sakana AI", name: "Sakana Namazu 2", releaseDate: "2026-12-01", sourceType: "rss", officialUrl: "https://sakana.ai/namazu-2/" },
+    ],
+  });
+
+  // Dirty existing records were purged, duplicates collapsed, only 3 genuine new models added
+  assert.equal(merged.crawledModels.length, 3);
+  const names = merged.crawledModels.map((m) => m.name).sort();
+  assert.deepEqual(names, ["GPT-6.1 Terra", "Grok 4.5", "Sakana Namazu 2"]);
+  const terra = merged.crawledModels.find((m) => m.name === "GPT-6.1 Terra");
+  assert.equal(terra.officialUrl, "https://openai.com/index/gpt-6-1-terra");
+  assert.equal(terra.discoveredFrom, "OpenRouter API, OpenAI News RSS");
   assert.equal(validateDataset({ orgs, models: merged.mergedModels }), true);
 });
 

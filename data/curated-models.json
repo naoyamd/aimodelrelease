@@ -357,7 +357,7 @@
     },
     "officialUrl": "https://openai.com/index/introducing-gpt-5-4/",
     "source": "curated",
-    "aliases": ["gpt-5.4", "gpt-5.4-mini", "gpt-5.4-nano"]
+    "aliases": ["gpt-5.4", "gpt-5.4-pro", "gpt-5.4-mini", "gpt-5.4-nano"]
   },
   {
     "id": "openai-gpt-5-5",
@@ -381,7 +381,7 @@
     },
     "officialUrl": "https://openai.com/news/",
     "source": "curated",
-    "aliases": ["gpt-5.5"]
+    "aliases": ["gpt-5.5", "gpt-5.5-pro"]
   },
   {
     "id": "openai-gpt-5-6",
@@ -405,7 +405,7 @@
     },
     "officialUrl": "https://openai.com/news/",
     "source": "curated",
-    "aliases": ["gpt-5.6", "gpt-5.6-sol", "gpt-5.6-terra", "gpt-5.6-luna"]
+    "aliases": ["gpt-5.6", "gpt-5.6-sol", "gpt-5.6-sol-pro", "gpt-5.6-terra", "gpt-5.6-terra-pro", "gpt-5.6-luna", "gpt-5.6-luna-pro"]
   },
   {
     "id": "openai-gpt-6",
@@ -429,7 +429,7 @@
     },
     "officialUrl": "https://openai.com/news/",
     "source": "curated",
-    "aliases": ["gpt-6", "gpt-6-astra", "gpt-6-sol", "gpt-6-luna"]
+    "aliases": ["gpt-6", "gpt-6-astra", "gpt-6-astra-pro", "gpt-6-sol", "gpt-6-sol-pro", "gpt-6-luna", "gpt-6-luna-pro"]
   },
   {
     "id": "openai-gpt-6-2",
@@ -453,7 +453,7 @@
     },
     "officialUrl": "https://openai.com/news/",
     "source": "curated",
-    "aliases": ["gpt-6.2", "gpt-6.2-astra", "gpt-6.2-sol"]
+    "aliases": ["gpt-6.2", "gpt-6.2-astra", "gpt-6.2-astra-pro", "gpt-6.2-sol", "gpt-6.2-sol-pro"]
   },
 
   {
@@ -1199,7 +1199,7 @@
     },
     "officialUrl": "https://deepmind.google/blog/",
     "source": "curated",
-    "aliases": ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
+    "aliases": ["gemini-3.5", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
   },
   {
     "id": "google-gemini-3-8",
@@ -2115,7 +2115,7 @@
     },
     "officialUrl": "https://mistral.ai/news",
     "source": "curated",
-    "aliases": ["mistral-small-4", "leanstral"]
+    "aliases": ["mistral-small-4", "mistral-small-4-119b-2603", "leanstral"]
   },
   {
     "id": "mistral-large-4",
@@ -2644,7 +2644,7 @@
     },
     "officialUrl": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528",
     "source": "curated",
-    "aliases": ["deepseek-r1-0528", "r1-0528"]
+    "aliases": ["deepseek-r1-0528", "r1-0528", "deepseek-r1-0528-qwen3-8b"]
   },
   {
     "id": "deepseek-v3-1",
@@ -2692,7 +2692,7 @@
     },
     "officialUrl": "https://mistral.ai/news/pixtral-large",
     "source": "curated",
-    "aliases": ["pixtral-large", "pixtral large"]
+    "aliases": ["pixtral-large", "pixtral large", "pixtral-large-2502"]
   },
   {
     "id": "mistral-medium-3",
@@ -3260,9 +3260,32 @@
     "aliases": ["command-a+", "command-a-plus", "command a+"]
   },
   {
+    "id": "amazon-titan-text-premier",
+    "orgId": "amazon",
+    "name": "Amazon Titan Text Premier",
+    "releaseDate": "2024-04-30",
+    "releaseMonth": "2024-04",
+    "tier": "notable",
+    "categories": ["compact"],
+    "openWeights": false,
+    "contextWindow": "32K",
+    "summary": {
+      "ja": "Amazon Bedrock の自社第1世代 Titan テキストモデルの最上位版。RAG・要約・エンタープライズ業務向けに最適化。",
+      "zh": "Amazon Bedrock 第一代自研 Titan 文本系列最高配版本，面向 RAG 检索增强与企业级摘要任务优化。",
+      "en": "Top-tier model in Amazon's first-generation Titan text family on Bedrock, tuned for RAG, summarization, and enterprise agents."
+    },
+    "highlights": {
+      "ja": ["Nova 登場前の AWS 自社製テキスト基盤モデルの代表格", "Bedrock Knowledge Bases や Guardrails とネイティブ統合"],
+      "zh": ["Nova 家族诞生前 AWS 自研文本大模型的核心代表", "原生集成 Bedrock 知识库与安全护栏能力"],
+      "en": ["Flagship first-party text model on Bedrock prior to the Nova generation", "Natively tuned for Bedrock Knowledge Bases and enterprise RAG"]
+    },
+    "officialUrl": "https://aws.amazon.com/bedrock/titan/",
+    "source": "curated",
+    "aliases": ["amazon-titan-text-premier", "titan-text-premier", "amazon-titan"]
+  },
+  {
     "id": "amazon-nova-1",
-    "orgId": "others",
-    "creator": "Amazon",
+    "orgId": "amazon",
     "name": "Amazon Nova (Micro / Lite / Pro)",
     "releaseDate": "2024-12-03",
     "releaseMonth": "2024-12",
@@ -3282,12 +3305,35 @@
     },
     "officialUrl": "https://www.aboutamazon.com/news/aws/amazon-nova-artificial-intelligence-bedrock-aws",
     "source": "curated",
-    "aliases": ["amazon-nova", "nova-pro", "nova-lite", "amazon-nova-1"]
+    "aliases": ["amazon-nova", "nova-micro", "nova-lite", "nova-pro", "nova-micro-1.0", "nova-lite-1.0", "nova-pro-1.0", "amazon-nova-1"]
+  },
+  {
+    "id": "amazon-nova-sonic",
+    "orgId": "amazon",
+    "name": "Amazon Nova Sonic",
+    "releaseDate": "2025-04-08",
+    "releaseMonth": "2025-04",
+    "tier": "notable",
+    "categories": ["multimodal"],
+    "openWeights": false,
+    "contextWindow": "32K",
+    "summary": {
+      "ja": "音声理解と音声生成を単一モデルに統合した Amazon のリアルタイム音声対話基盤（Speech-to-Speech）。",
+      "zh": "亚马逊推出的原生端到端实时语音对话模型（Speech-to-Speech），将语音理解与自然语音合成融为一体。",
+      "en": "Amazon's unified speech-to-speech foundation model delivering low-latency, human-like conversational voice AI on Bedrock."
+    },
+    "highlights": {
+      "ja": ["話者のトーンや間合いを反映した双方向ストリーミング音声会話", "ツール呼び出し・RAG と連携したコールセンター/音声エージェント対応"],
+      "zh": ["支持双工流式语音交互与情感语调自适应", "原生支持函数调用与企业知识库检索的实时语音代理"],
+      "en": ["Bidirectional streaming speech-to-speech with expressive prosody", "Supports real-time tool calling and enterprise voice-agent grounding"]
+    },
+    "officialUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-nova-sonic-human-like-voice-conversations-for-generative-ai-applications/",
+    "source": "curated",
+    "aliases": ["amazon-nova-sonic", "nova-sonic"]
   },
   {
     "id": "amazon-nova-premier",
-    "orgId": "others",
-    "creator": "Amazon",
+    "orgId": "amazon",
     "name": "Amazon Nova Premier",
     "releaseDate": "2025-04-30",
     "releaseMonth": "2025-04",
@@ -3301,13 +3347,85 @@
       "en": "Most capable first-gen Amazon Nova model with 1M context, orchestrating multi-agent workflows and custom Bedrock distillation."
     },
     "highlights": {
-      "ja": ["最大 100万トークンのテキスト・音声以外の動画/画像混合入力を一括理解", "Amazon Bedrock でのカスタム教師・生徒モデル蒸留パイプラインの中核"],
+      "ja": ["最大 100万トークンのテキスト・動画/画像混合入力を一括理解", "Amazon Bedrock でのカスタム教師・生徒モデル蒸留パイプラインの中核"],
       "zh": ["支持 100 万级文本、图像与长视频混合上下文推理", "专长作为 Bedrock 模型蒸馏教师机，赋能低成本私有化小模型"],
       "en": ["Processes 1M-token text, image, and video mixes in single prompts", "Built specifically as a distillation teacher for specialized Nova Lite/Micro"]
     },
     "officialUrl": "https://aws.amazon.com/ai/generative-ai/nova/",
     "source": "curated",
-    "aliases": ["amazon-nova-premier", "nova-premier"]
+    "aliases": ["amazon-nova-premier", "nova-premier", "nova-premier-1.0"]
+  },
+  {
+    "id": "amazon-nova-2",
+    "orgId": "amazon",
+    "name": "Amazon Nova 2 (Lite / Pro / Sonic / Omni)",
+    "releaseDate": "2025-12-02",
+    "releaseMonth": "2025-12",
+    "tier": "flagship",
+    "categories": ["flagship", "reasoning", "multimodal"],
+    "openWeights": false,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "AWS re:Invent 2025 で発表された第2世代 Nova ファミリー。推論強度制御・1Mコンテキスト・全モダリティ統合（Omni）へ大幅刷新。",
+      "zh": "AWS re:Invent 2025 发布的第二代 Nova 大模型家族，引入可控思考深度、1M 上下文以及全模态理解与生成（Omni）。",
+      "en": "Second-generation Amazon Nova family unveiled at AWS re:Invent 2025 with controllable reasoning, 1M context, Nova 2 Sonic, and Nova 2 Omni."
+    },
+    "highlights": {
+      "ja": ["Nova 2 Lite / Pro で Low・Medium・High の推論予算制御と自律エージェントに対応", "テキスト・画像・音声・動画を単一モデルで入出力する Nova 2 Omni と Nova Forge を同時展開"],
+      "zh": ["Nova 2 Lite/Pro 支持多档思考强度调节与复杂多步代理任务", "同步推出全模态 Nova 2 Omni、升级版 Nova 2 Sonic 与开放训练平台 Nova Forge"],
+      "en": ["Controllable reasoning effort (low/medium/high) across Nova 2 Lite & Pro with 1M context", "Expanded with all-in-one Nova 2 Omni, Nova 2 Sonic, and Nova Forge open training"]
+    },
+    "officialUrl": "https://aws.amazon.com/blogs/aws/introducing-amazon-nova-2-lite-a-fast-cost-effective-reasoning-model/",
+    "source": "curated",
+    "aliases": ["amazon-nova-2", "nova-2", "nova-2-lite", "nova-2-lite-v1", "nova-2-pro", "nova-2-sonic", "nova-2-omni"]
+  },
+  {
+    "id": "amazon-nova-2-5-sonic",
+    "orgId": "amazon",
+    "name": "Amazon Nova 2.5 Sonic",
+    "releaseDate": "2026-10-05",
+    "releaseMonth": "2026-10",
+    "tier": "notable",
+    "categories": ["multimodal", "compact"],
+    "openWeights": false,
+    "contextWindow": "128K",
+    "summary": {
+      "ja": "リアルタイム音声エージェント向けに遅延削減とツール呼び出し・指示追従精度を大きく高めた音声対話モデルの大型強化版。",
+      "zh": "面向实时语音代理场景升级的端到端语音大模型，显著降低交互延迟并提升工具调用与多语种表现。",
+      "en": "Major upgrade to Amazon's speech-to-speech voice agent model with lower latency, polyglot voices, and sharper tool-calling accuracy."
+    },
+    "highlights": {
+      "ja": ["複雑な外部APIツール連携を伴うリアルタイム音声会話の成功率を改善", "多言語切替と割り込み発話への応答性を強化"],
+      "zh": ["显著增强实时语音会话中的复杂函数调用与指令遵循可靠性", "进一步优化低延迟双工打断与多语种自然发音"],
+      "en": ["Higher tool-calling reliability and instruction-following for live voice agents", "Lower conversational latency with improved polyglot voice synthesis"]
+    },
+    "officialUrl": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-nova-2.5-Sonic/",
+    "source": "curated",
+    "aliases": ["amazon-nova-2.5-sonic", "nova-2.5-sonic"]
+  },
+  {
+    "id": "amazon-ergo",
+    "orgId": "amazon",
+    "name": "Amazon Ergo",
+    "releaseDate": "2026-12-01",
+    "releaseMonth": "2026-12",
+    "tier": "flagship",
+    "categories": ["flagship", "reasoning", "open-weights"],
+    "openWeights": true,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "AWS re:Invent 2026 で電撃発表された Amazon 初の大規模オープンウェイト・フロンティアモデル（総計 1.1T / 活性 55B MoE）。コーディング・自律エージェント特化。",
+      "zh": "AWS re:Invent 2026 突然发布的亚马逊首个超大规模开放权重前沿模型（总参 1.1T / 激活 55B MoE），专为软件工程与高频智能体打造。",
+      "en": "Amazon's surprise frontier open-weights 1.1T MoE (55B active) model launched at AWS re:Invent 2026, built for software engineering and ultra-fast coding agents."
+    },
+    "highlights": {
+      "ja": ["総パラメータ 1.1T（活性 55B）MoE・1M コンテキストを商用利用可能なオープンウェイトで Hugging Face 公開", "Trainium ベースの Bedrock 上で 400+ tok/s（Turbo モードで最大 2,200 tok/s プレビュー）の超高速推論を実現"],
+      "zh": ["1.1 万亿总参（55B 激活）MoE 架构与 1M 上下文，已在 Hugging Face 开放商用权重", "依托 AWS Trainium 在 Bedrock 实现 400+ tok/s（Turbo 模式预览高达 2,200 tok/s）"],
+      "en": ["1.1T total / 55B active MoE with 1M context released as commercial open weights on Hugging Face", "Runs at 400+ tok/s on AWS Trainium Bedrock ($1/$3 per 1M tokens) with 2,200 tok/s Turbo preview"]
+    },
+    "officialUrl": "https://www.aboutamazon.com/news/aws/introducing-amazon-ergo-frontier-open-weights-model",
+    "source": "curated",
+    "aliases": ["amazon-ergo", "ergo", "ergo-1.0", "amazon-ergo-1.0"]
   },
   {
     "id": "flux-1",
@@ -4100,5 +4218,105 @@
     "officialUrl": "https://huggingface.co/pfnet",
     "source": "curated",
     "aliases": ["plamo-3-translate", "plamo 3 translate"]
+  },
+  {
+    "id": "sakana-fugu-ultra",
+    "orgId": "japan",
+    "creator": "Sakana AI",
+    "name": "Fugu Ultra",
+    "releaseDate": "2026-06-22",
+    "releaseMonth": "2026-06",
+    "tier": "flagship",
+    "categories": ["flagship", "reasoning"],
+    "openWeights": false,
+    "contextWindow": "256K",
+    "summary": {
+      "ja": "東京発 Sakana AI が展開したマルチエージェント協調・進化的推論アーキテクチャ採用の高性能モデルライン（Fugu Ultra）。",
+      "zh": "东京 AI 独角兽 Sakana AI 推出的多智能体协同推理旗舰系列（Fugu Ultra）。",
+      "en": "Tokyo-based Sakana AI's flagship multi-agent reasoning model line (Fugu Ultra) combining evolutionary orchestration with frontier reasoning."
+    },
+    "highlights": {
+      "ja": ["複数モデルの強みを統合する Sakana AI 独自の進化的オーケストレーション基盤", "日本語業務・高度推論ベンチマークで国産モデル最上位クラスを達成"],
+      "zh": ["融合 Sakana AI 独创的进化式多模型协同与深度思考机制", "在日语复杂推理与企业任务评测中位居日本自研前列"],
+      "en": ["Built on Sakana AI's multi-agent ensemble and evolutionary reasoning stack", "Available via Sakana AI platform and OpenRouter API"]
+    },
+    "officialUrl": "https://sakana.ai/",
+    "source": "curated",
+    "aliases": ["fugu-ultra", "fugu ultra", "sakana-fugu-ultra"]
+  },
+  {
+    "id": "sakana-namazu",
+    "orgId": "japan",
+    "creator": "Sakana AI",
+    "name": "Sakana Namazu",
+    "releaseDate": "2026-08-03",
+    "releaseMonth": "2026-08",
+    "tier": "flagship",
+    "categories": ["flagship", "reasoning"],
+    "openWeights": false,
+    "contextWindow": "256K",
+    "summary": {
+      "ja": "Sakana AI の日本語・日本文化特化フラッグシップ LLM。256K コンテキスト、高度推論、Web 検索・コーディング、自然な敬語表現を実現。",
+      "zh": "Sakana AI 发布的日语与日本文化旗舰大模型，支持 256K 上下文、复杂推理、联网检索、代码生成及地道商务敬语。",
+      "en": "Sakana AI's flagship Japanese-centric foundation model with 256K context, deep reasoning, coding, and nuanced Japanese cultural fluency."
+    },
+    "highlights": {
+      "ja": ["最大 256K コンテキストとツール連携・自律検索を備えた日本発フラッグシップ", "敬語・ビジネス文書・日本の社会文化的ニュアンスを高度に最適化"],
+      "zh": ["支持 256K 长上下文、工具调用与复杂编程任务", "深度适配日本职场敬语、制度常识与平衡化表达"],
+      "en": ["256K context window with agentic search, coding, and multi-step reasoning", "Post-trained specifically for Japanese keigo, enterprise workflows, and cultural nuance"]
+    },
+    "officialUrl": "https://sakana.ai/",
+    "source": "curated",
+    "aliases": ["sakana-namazu", "namazu", "sakana-namazu-v1.0"]
+  },
+  {
+    "id": "sakana-fugu-max-v2",
+    "orgId": "japan",
+    "creator": "Sakana AI",
+    "name": "Fugu Max & Ultra v2",
+    "releaseDate": "2026-09-11",
+    "releaseMonth": "2026-09",
+    "tier": "flagship",
+    "categories": ["flagship", "reasoning"],
+    "openWeights": false,
+    "contextWindow": "256K",
+    "summary": {
+      "ja": "Sakana AI の Fugu シリーズ第2世代（Fugu Max / Fugu Ultra v2）。長文推論とエージェント実行精度をさらに引き上げ。",
+      "zh": "Sakana AI 推出的 Fugu 第二代高阶系列（Fugu Max 与 Fugu Ultra v2），大幅强化长程推理与代理可靠性。",
+      "en": "Second-generation Sakana AI Fugu lineup (Fugu Max & Fugu Ultra v2) delivering stronger deep reasoning and enterprise agent throughput."
+    },
+    "highlights": {
+      "ja": ["最上位 Fugu Max と改良版 Fugu Ultra v2 を同時展開", "金融・研究開発・コーディング領域での長時間思考タスクを強化"],
+      "zh": ["同步推出旗舰级 Fugu Max 与升级版 Fugu Ultra v2", "面向金融分析、科研与软件工程强化长链条深度思考"],
+      "en": ["Simultaneous launch of top-tier Fugu Max and upgraded Fugu Ultra v2", "Enhanced reasoning stability for finance, R&D, and coding workflows"]
+    },
+    "officialUrl": "https://sakana.ai/",
+    "source": "curated",
+    "aliases": ["fugu-max", "fugu-ultra-v2", "fugu max", "fugu ultra v2"]
+  },
+  {
+    "id": "sakana-namazu-small",
+    "orgId": "japan",
+    "creator": "Sakana AI",
+    "name": "Sakana Namazu Small",
+    "releaseDate": "2026-11-25",
+    "releaseMonth": "2026-11",
+    "tier": "notable",
+    "categories": ["reasoning", "compact"],
+    "openWeights": false,
+    "contextWindow": "256K",
+    "summary": {
+      "ja": "Sakana Namazu の日本語性能と推論力を高効率・低遅延な小型モデルへ凝縮した最新エディション（Sakana AI 公式発表）。",
+      "zh": "将 Sakana Namazu 的日语理解与推理能力浓缩至高性价比轻量规格的最新版本。",
+      "en": "Compact, high-efficiency edition of Sakana AI's Japanese Namazu series delivering low-latency reasoning and enterprise Japanese fluency."
+    },
+    "highlights": {
+      "ja": ["高速・低コスト運用と高品質な日本語敬語・業務対応を両立", "オンプレ・エンタープライズ導入を視野に入れた実戦向け軽量設計"],
+      "zh": ["在低延迟与低成本下保留出色的日语商务写作与逻辑推理表现", "面向企业高并发生产环境与轻量化部署场景优化"],
+      "en": ["Fast, cost-efficient sibling to flagship Sakana Namazu", "Engineered for high-throughput Japanese enterprise deployments"]
+    },
+    "officialUrl": "https://sakana.ai/namazu-small/",
+    "source": "curated",
+    "aliases": ["sakana-namazu-small", "namazu-small"]
   }
 ]

@@ -18,8 +18,17 @@ export async function crawlRssFeeds({ fetchFn = globalThis.fetch, feeds = RSS_FE
       for (const entry of entries) {
         const dateObj = toIsoDate(entry.publishedAt);
         if (!dateObj) continue;
+        let resolvedLink = entry.link || "";
+        if (resolvedLink && !resolvedLink.startsWith("http")) {
+          try {
+            resolvedLink = new URL(resolvedLink, feed.url).href;
+          } catch {
+            // keep original if URL resolution fails
+          }
+        }
         items.push({
           orgId: feed.orgId,
+          ...(feed.creator ? { creator: feed.creator } : {}),
           name: entry.title,
           releaseDate: dateObj.releaseDate,
           releaseMonth: dateObj.releaseMonth,
@@ -27,7 +36,7 @@ export async function crawlRssFeeds({ fetchFn = globalThis.fetch, feeds = RSS_FE
           modality: "",
           contextTokens: null,
           openWeights: feed.orgId === "mistral",
-          officialUrl: entry.link,
+          officialUrl: resolvedLink,
           sourceType: "rss",
           discoveredFrom: feed.label,
         });

@@ -318,17 +318,17 @@ input {
 
 .m-group-header-row {
   display: grid;
-  grid-template-columns: 68px repeat(var(--col-count, 12), minmax(0, 1fr));
+  grid-template-columns: 62px repeat(var(--col-count, 13), minmax(0, 1fr));
   border-bottom: 1.5px solid var(--border-heavy);
 }
 
 .m-group-corner {
-  padding: 4px 6px;
+  padding: 4px 5px;
   border-right: 2px solid var(--border-heavy);
   background: var(--invert-bg);
   color: var(--invert-fg);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 8.5px;
   font-weight: 700;
   display: flex;
   align-items: center;
@@ -339,16 +339,16 @@ input {
 .m-group-band {
   border: 0;
   border-right: 1px solid var(--border-light);
-  padding: 5px 7px;
+  padding: 5px 6px;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 9.5px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 6px;
+  gap: 5px;
   cursor: pointer;
   min-width: 0;
   text-align: left;
@@ -425,13 +425,13 @@ input {
 
 .m-col-header-row {
   display: grid;
-  grid-template-columns: 68px repeat(var(--col-count, 12), minmax(0, 1fr));
+  grid-template-columns: 62px repeat(var(--col-count, 13), minmax(0, 1fr));
   background: var(--bg);
   border-bottom: 2px solid var(--border-heavy);
 }
 
 .m-corner-cell {
-  padding: 8px 6px;
+  padding: 7px 5px;
   border-right: 2px solid var(--border-heavy);
   background: var(--invert-bg);
   color: var(--invert-fg);
@@ -442,7 +442,7 @@ input {
 
 .m-corner-main {
   font-family: var(--font-mono);
-  font-size: 9.5px;
+  font-size: 9px;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -450,7 +450,7 @@ input {
 .m-corner-sub {
   margin-top: 2px;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 8.5px;
   opacity: 0.76;
 }
 
@@ -459,7 +459,7 @@ input {
   border-top: 6px solid var(--org-ink);
   border-right: 1px solid var(--border-heavy);
   background: color-mix(in srgb, var(--org-ink) 5%, var(--bg));
-  padding: 6px 5px;
+  padding: 6px 4px;
   text-align: left;
   cursor: pointer;
   display: flex;
@@ -481,13 +481,13 @@ input {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 4px;
+  gap: 3px;
 }
 
 .m-org-title {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   min-width: 0;
 }
 
@@ -499,7 +499,7 @@ input {
   background: var(--org-ink);
   color: var(--org-fg);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 8.5px;
   font-weight: 700;
   line-height: 1.2;
   flex-shrink: 0;
@@ -507,7 +507,7 @@ input {
 
 .m-org-name {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 10px;
   font-weight: 700;
   text-transform: uppercase;
   white-space: nowrap;
@@ -517,16 +517,16 @@ input {
 
 .m-org-count {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 9.5px;
   font-weight: 700;
-  padding: 0 5px;
+  padding: 0 4px;
   background: var(--invert-bg);
   color: var(--invert-fg);
   flex-shrink: 0;
 }
 
 .m-org-tag {
-  font-size: 10px;
+  font-size: 9.5px;
   color: var(--ink-dim);
   white-space: nowrap;
   overflow: hidden;
@@ -569,7 +569,7 @@ input {
 /* Rows & Continuous Vertical Lane Color Identity */
 .m-row {
   display: grid;
-  grid-template-columns: 68px repeat(var(--col-count, 12), minmax(0, 1fr));
+  grid-template-columns: 62px repeat(var(--col-count, 13), minmax(0, 1fr));
   border-bottom: 1px solid var(--border-light);
 }
 
@@ -579,7 +579,7 @@ input {
 
 .m-month-cell {
   border-right: 2px solid var(--border-heavy);
-  padding: 6px 7px;
+  padding: 6px 5px;
   background: var(--bg-subtle);
   display: flex;
   flex-direction: column;
@@ -622,7 +622,7 @@ input {
 
 .m-cell {
   border-right: 1px solid var(--border-light);
-  padding: 4px;
+  padding: 3.5px;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -667,9 +667,10 @@ input {
 .m-matrix[data-hover-org="openai"] .m-cell[data-org="openai"],
 .m-matrix[data-hover-org="anthropic"] .m-cell[data-org="anthropic"],
 .m-matrix[data-hover-org="google"] .m-cell[data-org="google"],
-.m-matrix[data-hover-org="meta"] .m-cell[data-org="meta"],
-.m-matrix[data-hover-org="deepseek"] .m-cell[data-org="deepseek"],
 .m-matrix[data-hover-org="xai"] .m-cell[data-org="xai"],
+.m-matrix[data-hover-org="meta"] .m-cell[data-org="meta"],
+.m-matrix[data-hover-org="amazon"] .m-cell[data-org="amazon"],
+.m-matrix[data-hover-org="deepseek"] .m-cell[data-org="deepseek"],
 .m-matrix[data-hover-org="mistral"] .m-cell[data-org="mistral"],
 .m-matrix[data-hover-org="qwen"] .m-cell[data-org="qwen"],
 .m-matrix[data-hover-org="glm"] .m-cell[data-org="glm"],
@@ -682,9 +683,10 @@ input {
 .m-matrix[data-hover-org="openai"] .m-org-head[data-org="openai"],
 .m-matrix[data-hover-org="anthropic"] .m-org-head[data-org="anthropic"],
 .m-matrix[data-hover-org="google"] .m-org-head[data-org="google"],
-.m-matrix[data-hover-org="meta"] .m-org-head[data-org="meta"],
-.m-matrix[data-hover-org="deepseek"] .m-org-head[data-org="deepseek"],
 .m-matrix[data-hover-org="xai"] .m-org-head[data-org="xai"],
+.m-matrix[data-hover-org="meta"] .m-org-head[data-org="meta"],
+.m-matrix[data-hover-org="amazon"] .m-org-head[data-org="amazon"],
+.m-matrix[data-hover-org="deepseek"] .m-org-head[data-org="deepseek"],
 .m-matrix[data-hover-org="mistral"] .m-org-head[data-org="mistral"],
 .m-matrix[data-hover-org="qwen"] .m-org-head[data-org="qwen"],
 .m-matrix[data-hover-org="glm"] .m-org-head[data-org="glm"],
@@ -775,9 +777,9 @@ input {
 }
 
 .m-entry-name {
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.24;
   word-break: break-word;
 }
 
@@ -787,7 +789,7 @@ input {
 
 .m-entry-date {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 9.5px;
   color: var(--ink-dim);
   flex-shrink: 0;
 }
@@ -1074,13 +1076,13 @@ input {
   flex-wrap: wrap;
 }
 
-@media (max-width: 1439px) {
+@media (max-width: 1519px) {
   .m-matrix-scroll-wrap {
     overflow-x: auto;
   }
 
   .m-matrix {
-    min-width: 1420px;
+    min-width: 1500px;
   }
 }
 
