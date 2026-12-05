@@ -397,6 +397,48 @@
     ]
   },
   {
+    "id": "others-minimax-m4",
+    "orgId": "others",
+    "creator": "MiniMax",
+    "name": "MiniMax M4",
+    "releaseDate": "2026-12-03",
+    "releaseMonth": "2026-12",
+    "tier": "flagship",
+    "categories": [
+      "flagship",
+      "reasoning",
+      "open-weights",
+      "multimodal"
+    ],
+    "openWeights": true,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "MiniMaxが公開したMiniMax M4（フラッグシップ世代モデル・オープンウェイト公開・高度推論対応）。",
+      "zh": "MiniMax发布的 MiniMax M4，新一代旗舰模型、开放权重开源、支持深度推理。",
+      "en": "MiniMax M4 by MiniMax: MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding ag…"
+    },
+    "highlights": {
+      "ja": [
+        "2026-12-03 公開（自動クロール検知: OpenRouter API）",
+        "フラッグシップ世代モデル / オープンウェイト公開 / 高度推論対応 / マルチモーダル対応 / 最大1Mコンテキスト"
+      ],
+      "zh": [
+        "发布于 2026-12-03（每日自动抓取收录）",
+        "新一代旗舰模型 / 开放权重开源 / 支持深度推理 / 多模态理解 / 支持 1M 上下文"
+      ],
+      "en": [
+        "Released 2026-12-03 (auto-tracked via OpenRouter API)",
+        "Flagship release · open-weights · advanced reasoning · multimodal · 1M context window"
+      ]
+    },
+    "officialUrl": "https://openrouter.ai/models/minimax/minimax-m4",
+    "source": "crawled",
+    "discoveredFrom": "OpenRouter API",
+    "aliases": [
+      "minimax m4"
+    ]
+  },
+  {
     "id": "glm-glm-4-5-air",
     "orgId": "glm",
     "name": "GLM 4.5 Air",
@@ -4440,45 +4482,81 @@
     ]
   },
   {
-    "id": "others-minimax-m4",
-    "orgId": "others",
-    "creator": "MiniMax",
-    "name": "MiniMax M4",
-    "releaseDate": "2026-12-03",
-    "releaseMonth": "2026-12",
+    "id": "openai-gpt-5-6-cyber",
+    "orgId": "openai",
+    "name": "GPT-5.6 Cyber",
+    "releaseDate": "2026-10-29",
+    "releaseMonth": "2026-10",
     "tier": "flagship",
     "categories": [
       "flagship",
       "reasoning",
-      "open-weights",
       "multimodal"
     ],
-    "openWeights": true,
-    "contextWindow": "1M",
+    "openWeights": false,
+    "contextWindow": "400K",
     "summary": {
-      "ja": "MiniMaxが公開したMiniMax M4（フラッグシップ世代モデル・オープンウェイト公開・高度推論対応）。",
-      "zh": "MiniMax发布的 MiniMax M4，新一代旗舰模型、开放权重开源、支持深度推理。",
-      "en": "MiniMax M4 by MiniMax: MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding ag…"
+      "ja": "OpenAIが公開したGPT-5.6 Cyber（フラッグシップ世代モデル・クラウド/API展開・高度推論対応）。",
+      "zh": "OpenAI发布的 GPT-5.6 Cyber，新一代旗舰模型、云端 API 服务、支持深度推理。",
+      "en": "GPT-5.6 Cyber by OpenAI: GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation…"
     },
     "highlights": {
       "ja": [
-        "2026-12-03 公開（自動クロール検知: OpenRouter API）",
-        "フラッグシップ世代モデル / オープンウェイト公開 / 高度推論対応 / マルチモーダル対応 / 最大1Mコンテキスト"
+        "2026-10-29 公開（自動クロール検知: OpenRouter API）",
+        "フラッグシップ世代モデル / クラウド/API展開 / 高度推論対応 / マルチモーダル対応 / 最大400Kコンテキスト"
       ],
       "zh": [
-        "发布于 2026-12-03（每日自动抓取收录）",
-        "新一代旗舰模型 / 开放权重开源 / 支持深度推理 / 多模态理解 / 支持 1M 上下文"
+        "发布于 2026-10-29（每日自动抓取收录）",
+        "新一代旗舰模型 / 云端 API 服务 / 支持深度推理 / 多模态理解 / 支持 400K 上下文"
       ],
       "en": [
-        "Released 2026-12-03 (auto-tracked via OpenRouter API)",
-        "Flagship release · open-weights · advanced reasoning · multimodal · 1M context window"
+        "Released 2026-10-29 (auto-tracked via OpenRouter API)",
+        "Flagship release · API / cloud release · advanced reasoning · multimodal · 400K context window"
       ]
     },
-    "officialUrl": "https://openrouter.ai/models/minimax/minimax-m4",
+    "officialUrl": "https://openrouter.ai/models/openai/gpt-5.6-cyber",
     "source": "crawled",
     "discoveredFrom": "OpenRouter API",
     "aliases": [
-      "minimax m4"
+      "gpt-5.6 cyber"
+    ]
+  },
+  {
+    "id": "anthropic-claude-mythos-5-1",
+    "orgId": "anthropic",
+    "name": "Claude Mythos 5.1",
+    "releaseDate": "2026-10-29",
+    "releaseMonth": "2026-10",
+    "tier": "notable",
+    "categories": [
+      "multimodal"
+    ],
+    "openWeights": false,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "Anthropicが公開したClaude Mythos 5.1（主要アップデートモデル・クラウド/API展開・マルチモーダル対応）。",
+      "zh": "Anthropic发布的 Claude Mythos 5.1，重要版本更新、云端 API 服务、多模态理解。",
+      "en": "Claude Mythos 5.1 by Anthropic: Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as th…"
+    },
+    "highlights": {
+      "ja": [
+        "2026-10-29 公開（自動クロール検知: OpenRouter API）",
+        "主要アップデートモデル / クラウド/API展開 / マルチモーダル対応 / 最大1Mコンテキスト"
+      ],
+      "zh": [
+        "发布于 2026-10-29（每日自动抓取收录）",
+        "重要版本更新 / 云端 API 服务 / 多模态理解 / 支持 1M 上下文"
+      ],
+      "en": [
+        "Released 2026-10-29 (auto-tracked via OpenRouter API)",
+        "Notable release · API / cloud release · multimodal · 1M context window"
+      ]
+    },
+    "officialUrl": "https://openrouter.ai/models/anthropic/claude-mythos-5.1",
+    "source": "crawled",
+    "discoveredFrom": "OpenRouter API",
+    "aliases": [
+      "claude mythos 5.1"
     ]
   }
 ]
