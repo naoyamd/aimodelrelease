@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-07T11:04:32.711Z",
+  "generatedAt": "2026-12-08T12:53:56.776Z",
   "meta": {
-    "lastCrawledAt": "2026-12-07T11:04:32.711Z",
+    "lastCrawledAt": "2026-12-08T12:53:56.776Z",
     "mode": "live-crawl",
     "curatedCount": 178,
-    "crawledCount": 115,
-    "totalCount": 293,
-    "addedCount": 0,
-    "skippedCount": 2806,
+    "crawledCount": 116,
+    "totalCount": 294,
+    "addedCount": 1,
+    "skippedCount": 2804,
     "sources": [
       {
         "source": "openrouter",
         "ok": true,
         "mode": "live",
-        "fetchedCount": 464,
-        "candidatesCount": 246
+        "fetchedCount": 472,
+        "candidatesCount": 245
       },
       {
         "source": "rss",
@@ -584,6 +584,45 @@
       "discoveredFrom": "Google DeepMind Blog RSS",
       "aliases": [
         "gemini 4 live & gemini 4 live translate"
+      ]
+    },
+    {
+      "id": "others-nvidia-nemotron-3-5-bolt-e2b-2gb",
+      "orgId": "others",
+      "creator": "NVIDIA",
+      "name": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "releaseDate": "2026-11-18",
+      "releaseMonth": "2026-11",
+      "tier": "notable",
+      "categories": [
+        "open-weights"
+      ],
+      "openWeights": true,
+      "contextWindow": null,
+      "summary": {
+        "ja": "NVIDIAが公開したNVIDIA-Nemotron-3.5-Bolt-E2B-2GB（主要アップデートモデル・オープンウェイト公開）。",
+        "zh": "NVIDIA发布的 NVIDIA-Nemotron-3.5-Bolt-E2B-2GB，重要版本更新、开放权重开源。",
+        "en": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB by NVIDIA: transformers gguf nvidia pytorch nemotron-3.5 text-generation en ar bg cs da de el es et fi fr hi hr hu id it ja ko lt lv nl no pl pt ro ru sk sl sv…"
+      },
+      "highlights": {
+        "ja": [
+          "2026-11-18 公開（自動クロール検知: Hugging Face (nvidia)）",
+          "主要アップデートモデル / オープンウェイト公開"
+        ],
+        "zh": [
+          "发布于 2026-11-18（每日自动抓取收录）",
+          "重要版本更新 / 开放权重开源"
+        ],
+        "en": [
+          "Released 2026-11-18 (auto-tracked via Hugging Face (nvidia))",
+          "Notable release · open-weights"
+        ]
+      },
+      "officialUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "source": "crawled",
+      "discoveredFrom": "Hugging Face (nvidia)",
+      "aliases": [
+        "nvidia-nemotron-3.5-bolt-e2b-2gb"
       ]
     },
     {
