@@ -1,5 +1,5 @@
 {
-  "lastCrawledAt": "2026-12-10T16:29:06.907Z",
+  "lastCrawledAt": "2026-12-11T17:43:55.570Z",
   "mode": "live-crawl",
   "curatedCount": 178,
   "crawledCount": 116,
@@ -11,15 +11,15 @@
       "source": "openrouter",
       "ok": true,
       "mode": "live",
-      "fetchedCount": 474,
-      "candidatesCount": 246
+      "fetchedCount": 464,
+      "candidatesCount": 242
     },
     {
       "source": "rss",
       "ok": true,
       "mode": "live",
-      "fetchedCount": 1877,
-      "candidatesCount": 1877,
+      "fetchedCount": 1881,
+      "candidatesCount": 1881,
       "error": "mistral-news-mirror: HTTP 404"
     },
     {
