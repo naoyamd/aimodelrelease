@@ -1,25 +1,25 @@
 {
-  "lastCrawledAt": "2026-12-17T08:07:38.294Z",
+  "lastCrawledAt": "2026-12-18T07:50:26.981Z",
   "mode": "live-crawl",
   "curatedCount": 178,
   "crawledCount": 118,
   "totalCount": 296,
   "addedCount": 0,
-  "skippedCount": 2835,
+  "skippedCount": 2840,
   "sources": [
     {
       "source": "openrouter",
       "ok": true,
       "mode": "live",
       "fetchedCount": 472,
-      "candidatesCount": 245
+      "candidatesCount": 247
     },
     {
       "source": "rss",
       "ok": true,
       "mode": "live",
-      "fetchedCount": 1898,
-      "candidatesCount": 1898,
+      "fetchedCount": 1901,
+      "candidatesCount": 1901,
       "error": "mistral-news-mirror: HTTP 404"
     },
     {
