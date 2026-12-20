@@ -1,5 +1,5 @@
 {
-  "lastCrawledAt": "2026-12-19T07:31:39.740Z",
+  "lastCrawledAt": "2026-12-20T07:41:32.497Z",
   "mode": "live-crawl",
   "curatedCount": 178,
   "crawledCount": 118,
@@ -11,7 +11,7 @@
       "source": "openrouter",
       "ok": true,
       "mode": "live",
-      "fetchedCount": 477,
+      "fetchedCount": 479,
       "candidatesCount": 245
     },
     {
