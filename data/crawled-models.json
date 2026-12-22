@@ -4676,5 +4676,123 @@
     "aliases": [
       "devstral-small-2-24b-instruct-2512"
     ]
+  },
+  {
+    "id": "openai-gpt-6-2-cyber",
+    "orgId": "openai",
+    "name": "GPT-6.2 Cyber",
+    "releaseDate": "2026-12-21",
+    "releaseMonth": "2026-12",
+    "tier": "flagship",
+    "categories": [
+      "flagship",
+      "reasoning"
+    ],
+    "openWeights": false,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "OpenAIが公開したGPT-6.2 Cyber（フラッグシップ世代モデル・クラウド/API展開・高度推論対応）。",
+      "zh": "OpenAI发布的 GPT-6.2 Cyber，新一代旗舰模型、云端 API 服务、支持深度推理。",
+      "en": "GPT-6.2 Cyber by OpenAI: GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that…"
+    },
+    "highlights": {
+      "ja": [
+        "2026-12-21 公開（自動クロール検知: OpenRouter API）",
+        "フラッグシップ世代モデル / クラウド/API展開 / 高度推論対応 / 最大1Mコンテキスト"
+      ],
+      "zh": [
+        "发布于 2026-12-21（每日自动抓取收录）",
+        "新一代旗舰模型 / 云端 API 服务 / 支持深度推理 / 支持 1M 上下文"
+      ],
+      "en": [
+        "Released 2026-12-21 (auto-tracked via OpenRouter API)",
+        "Flagship release · API / cloud release · advanced reasoning · 1M context window"
+      ]
+    },
+    "officialUrl": "https://openrouter.ai/models/openai/gpt-6.2-cyber",
+    "source": "crawled",
+    "discoveredFrom": "OpenRouter API",
+    "aliases": [
+      "gpt-6.2 cyber"
+    ]
+  },
+  {
+    "id": "anthropic-claude-opus-5-6",
+    "orgId": "anthropic",
+    "name": "Claude Opus 5.6",
+    "releaseDate": "2026-12-21",
+    "releaseMonth": "2026-12",
+    "tier": "flagship",
+    "categories": [
+      "flagship",
+      "reasoning",
+      "multimodal"
+    ],
+    "openWeights": false,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "Anthropicが公開したClaude Opus 5.6（フラッグシップ世代モデル・クラウド/API展開・高度推論対応）。",
+      "zh": "Anthropic发布的 Claude Opus 5.6，新一代旗舰模型、云端 API 服务、支持深度推理。",
+      "en": "Claude Opus 5.6 by Anthropic: Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same…"
+    },
+    "highlights": {
+      "ja": [
+        "2026-12-21 公開（自動クロール検知: OpenRouter API）",
+        "フラッグシップ世代モデル / クラウド/API展開 / 高度推論対応 / マルチモーダル対応 / 最大1Mコンテキスト"
+      ],
+      "zh": [
+        "发布于 2026-12-21（每日自动抓取收录）",
+        "新一代旗舰模型 / 云端 API 服务 / 支持深度推理 / 多模态理解 / 支持 1M 上下文"
+      ],
+      "en": [
+        "Released 2026-12-21 (auto-tracked via OpenRouter API)",
+        "Flagship release · API / cloud release · advanced reasoning · multimodal · 1M context window"
+      ]
+    },
+    "officialUrl": "https://openrouter.ai/models/anthropic/claude-opus-5.6",
+    "source": "crawled",
+    "discoveredFrom": "OpenRouter API",
+    "aliases": [
+      "claude opus 5.6"
+    ]
+  },
+  {
+    "id": "anthropic-claude-sonnet-5-6",
+    "orgId": "anthropic",
+    "name": "Claude Sonnet 5.6",
+    "releaseDate": "2026-12-21",
+    "releaseMonth": "2026-12",
+    "tier": "flagship",
+    "categories": [
+      "flagship",
+      "multimodal"
+    ],
+    "openWeights": false,
+    "contextWindow": "1M",
+    "summary": {
+      "ja": "Anthropicが公開したClaude Sonnet 5.6（フラッグシップ世代モデル・クラウド/API展開・マルチモーダル対応）。",
+      "zh": "Anthropic发布的 Claude Sonnet 5.6，新一代旗舰模型、云端 API 服务、多模态理解。",
+      "en": "Claude Sonnet 5.6 by Anthropic: Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the…"
+    },
+    "highlights": {
+      "ja": [
+        "2026-12-21 公開（自動クロール検知: OpenRouter API）",
+        "フラッグシップ世代モデル / クラウド/API展開 / マルチモーダル対応 / 最大1Mコンテキスト"
+      ],
+      "zh": [
+        "发布于 2026-12-21（每日自动抓取收录）",
+        "新一代旗舰模型 / 云端 API 服务 / 多模态理解 / 支持 1M 上下文"
+      ],
+      "en": [
+        "Released 2026-12-21 (auto-tracked via OpenRouter API)",
+        "Flagship release · API / cloud release · multimodal · 1M context window"
+      ]
+    },
+    "officialUrl": "https://openrouter.ai/models/anthropic/claude-sonnet-5.6",
+    "source": "crawled",
+    "discoveredFrom": "OpenRouter API",
+    "aliases": [
+      "claude sonnet 5.6"
+    ]
   }
 ]
