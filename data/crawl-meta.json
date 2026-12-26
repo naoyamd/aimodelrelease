@@ -1,18 +1,18 @@
 {
-  "lastCrawledAt": "2026-12-25T08:40:22.549Z",
+  "lastCrawledAt": "2026-12-26T08:15:47.350Z",
   "mode": "live-crawl",
   "curatedCount": 178,
-  "crawledCount": 121,
-  "totalCount": 299,
-  "addedCount": 0,
+  "crawledCount": 122,
+  "totalCount": 300,
+  "addedCount": 1,
   "skippedCount": 2862,
   "sources": [
     {
       "source": "openrouter",
       "ok": true,
       "mode": "live",
-      "fetchedCount": 489,
-      "candidatesCount": 247
+      "fetchedCount": 491,
+      "candidatesCount": 248
     },
     {
       "source": "rss",
